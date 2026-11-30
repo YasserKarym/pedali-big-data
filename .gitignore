@@ -1,0 +1,4 @@
+trips_history.jsonl
+__pycache__/
+.venv/
+.env
